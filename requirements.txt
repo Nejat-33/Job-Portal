@@ -1,0 +1,20 @@
+# Web Framework
+fastapi>=0.110.0
+uvicorn[standard]
+pydantic-settings
+python-multipart
+
+# Database
+sqlalchemy>=2.0.0
+asyncpg
+alembic
+
+# Security
+passlib[bcrypt]
+python-jose[cryptography]
+python-dotenv
+
+# Task Queue & Storage
+celery
+redis
+aioboto3
